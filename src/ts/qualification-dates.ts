@@ -7,7 +7,7 @@ export const qualificationMonths = {
     "awsAif.issued": "2026-10",
     "fp3.issued": "2022-10",
     "accounting3.issued": "2022-10",
-    "toeicLr.test": "2025-03",
+    "toeicLr.test": "2026-10",
     "toeicSw.test": "2026-09",
     "jlptN1.test": "2021-12",
     "jlptN1.issued": "2022-04",
