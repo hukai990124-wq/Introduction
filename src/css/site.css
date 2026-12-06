@@ -105,6 +105,22 @@ h3 { font-family: var(--serif); font-size: 1.2rem; }
 .work-card { display: flex; flex-direction: column; align-items: flex-start; }
 .work-card-top { width: 100%; display: flex; align-items: center; justify-content: space-between; margin-bottom: 24px; }
 .work-symbol { color: var(--gold); font: 2.8rem monospace; line-height: 1; }
+.work-globe {
+  position: relative;
+  display: inline-block;
+  flex: none;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+}
+.work-globe::before,
+.work-globe::after {
+  content: "";
+  position: absolute;
+}
+.work-globe::before { inset: -2px 23%; border: 2px solid currentColor; border-radius: 50%; }
+.work-globe::after { inset: 32% 0; border-block: 2px solid currentColor; }
 .work-index { color: #a5b398; font: .7rem monospace; letter-spacing: .12em; }
 .work-card .certificate-category { color: #aab99a; font-size: .65rem; }
 .work-card h2 { font-size: 2rem; margin: 12px 0 18px; }
